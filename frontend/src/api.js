@@ -1,0 +1,5 @@
+const BASE = import.meta.env.VITE_API_URL || 'http://localhost:4000';
+export async function createUser(data){ const res = await fetch(`${BASE}/api/users`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}); if(!res.ok) throw new Error('Failed to create user'); return res.json(); }
+export async function bookParcel(data){ const res = await fetch(`${BASE}/api/parcels`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}); if(!res.ok){ const txt = await res.text(); throw new Error('Failed to book parcel: '+txt);} return res.json(); }
+export async function fetchParcel(code){ const res=await fetch(`${BASE}/api/parcels/${encodeURIComponent(code)}`); if(!res.ok) throw new Error('Parcel not found'); return res.json(); }
+export async function addEvent(code, data){ const res=await fetch(`${BASE}/api/parcels/${encodeURIComponent(code)}/events`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}); if(!res.ok) throw new Error('Failed to add event'); return res.json(); }

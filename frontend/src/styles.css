@@ -1,0 +1,16 @@
+:root{--accent:#0ea5a4}
+body{font-family:system-ui,Arial,Helvetica,sans-serif;margin:0;background:#f8fafc;color:#0f172a}
+.container{max-width:1100px;margin:0 auto;padding:18px}
+.hero{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#06b6d4, #7dd3fc);padding:28px;border-radius:12px;color:white}
+.hero-left h1{margin:0;font-size:28px}
+.tag{opacity:0.95}
+.nav button{margin-right:8px;padding:8px 10px;border-radius:8px;border:none;background:rgba(255,255,255,0.15);color:white;cursor:pointer}
+.hero-right .plane{animation:fly 6s linear infinite}
+@keyframes fly{0%{transform:translateX(-10px) rotate(0deg)}50%{transform:translateX(10px) rotate(6deg)}100%{transform:translateX(-10px) rotate(0deg)}}
+.main{background:white;padding:18px;border-radius:10px;margin-top:16px;box-shadow:0 6px 18px rgba(2,6,23,0.08)}
+.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.formGrid textarea{grid-column:1 / span 2}
+input,textarea,button{padding:10px;border:1px solid #e6edf3;border-radius:8px;font-size:14px}
+.row{display:flex;gap:8px;margin:8px 0}
+footer{text-align:center;margin-top:18px;color:#64748b}
+.homeCard{padding:18px;background:linear-gradient(180deg,#ecfeff,#ffffff);border-radius:10px}
